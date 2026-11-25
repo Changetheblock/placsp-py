@@ -1,0 +1,79 @@
+{
+ "nombre": "PatrimonialContractCode",
+ "nombre_largo": "Subtipos de contratos patrimoniales",
+ "version": "2.02",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.02/PatrimonialContractCode-2.02.gc",
+ "codigos": [
+  {
+   "codigo": "10",
+   "nombre": "Autorización demanial",
+   "name": "Government property authorization"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Concesión demanial",
+   "name": "Government property concession"
+  },
+  {
+   "codigo": "20",
+   "nombre": "Explotación de bienes inmuebles mediante arrendamiento",
+   "name": "Exploitation of immovable property by leasing"
+  },
+  {
+   "codigo": "21",
+   "nombre": "Explotación de bienes muebles mediante arrendamiento",
+   "name": "Exploitation of movable by leasing"
+  },
+  {
+   "codigo": "22",
+   "nombre": "Explotación de bienes de propiedad incorporal",
+   "name": "Exploitation of intangible property assets"
+  },
+  {
+   "codigo": "23",
+   "nombre": "Cesión de uso/titularidad",
+   "name": "Surrender of use / ownership"
+  },
+  {
+   "codigo": "30",
+   "nombre": "Adquisición de inmuebles",
+   "name": "Acquisition of properties"
+  },
+  {
+   "codigo": "31",
+   "nombre": "Adquisición de derechos de propiedad incorporal",
+   "name": "Acquisition of intangible property rights"
+  },
+  {
+   "codigo": "40",
+   "nombre": "Arrendamiento de inmuebles",
+   "name": "Rental of buildings"
+  },
+  {
+   "codigo": "50",
+   "nombre": "Enajenación de inmuebles",
+   "name": "Disposal of property"
+  },
+  {
+   "codigo": "51",
+   "nombre": "Enajenación de bienes muebles",
+   "name": "Alienation of movable"
+  },
+  {
+   "codigo": "52",
+   "nombre": "Enajenación de derechos de propiedad incorporal",
+   "name": "Disposal of intangible property rights"
+  },
+  {
+   "codigo": "60",
+   "nombre": "Permuta",
+   "name": "Swap"
+  },
+  {
+   "codigo": "100",
+   "nombre": "Otros contratos patrimoniales",
+   "name": "Other patrimonial contracts"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

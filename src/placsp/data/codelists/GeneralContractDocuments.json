@@ -1,0 +1,99 @@
+{
+ "nombre": "GeneralContractDocuments",
+ "nombre_largo": "General Contract Documents",
+ "version": "2.08",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.08/GeneralContractDocuments-2.08.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Actos públicos informativos ó de apertura de ofertas",
+   "name": "Informative public events or for opening tenders"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Composición de la mesa de contratación",
+   "name": "Composition of the jury"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Composición del comité de expertos",
+   "name": "Composition of the expert committee"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Suspensión del procedimiento",
+   "name": "Stay of proceedings"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Levantamiento de la suspensión del procedimiento",
+   "name": "Lifting the stay of proceedings"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Mantenimiento de los efectos del contrato",
+   "name": "Maintenance of the effects of contract"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Declaración de nulidad",
+   "name": "Declaration of invalidity"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Acuerdo de iniciación del expediente",
+   "name": "Decision to initiate the procurement file"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Memoria justificativa",
+   "name": "Justification report"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Informe de insuficiencia de medios",
+   "name": "Report on the insufficiency of own resources"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Documento de aprobación del expediente",
+   "name": "Procurement file approval document"
+  },
+  {
+   "codigo": "12",
+   "nombre": "Acta del órgano de asistencia",
+   "name": "Minutes of the assisting body"
+  },
+  {
+   "codigo": "13",
+   "nombre": "Informe de valoración de los criterios de adjudicación cuantificables mediante juicio de valor",
+   "name": "Evaluation report on the award criteria assessed by value judgement"
+  },
+  {
+   "codigo": "14",
+   "nombre": "Informe sobre las ofertas incursas en presunción de anormalidad",
+   "name": "Report on tenders presumed to be abnormally low"
+  },
+  {
+   "codigo": "15",
+   "nombre": "Composición del jurado del concurso de proyectos",
+   "name": "Composition of the design contest jury"
+  },
+  {
+   "codigo": "16",
+   "nombre": "Informe sobre la adhesión de licitadores al Sistema Dinámico de Adquisición",
+   "name": "Report on the admission of tenderers to the Dynamic Purchasing System"
+  },
+  {
+   "codigo": "17",
+   "nombre": "Formalización del Establecimiento del Sistema Dinámico de Adquisición",
+   "name": "Formalisation of the establishment of the Dynamic Purchasing System"
+  },
+  {
+   "codigo": "ZZZ",
+   "nombre": "Otros documentos",
+   "name": "Other Documents"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

@@ -1,0 +1,24 @@
+{
+ "nombre": "TenderDeliveryCode",
+ "nombre_largo": "TenderDelivery Code",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/TenderDeliveryCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Electrónica",
+   "name": null
+  },
+  {
+   "codigo": "2",
+   "nombre": "Manual",
+   "name": null
+  },
+  {
+   "codigo": "3",
+   "nombre": "Manual y/o Electrónica",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

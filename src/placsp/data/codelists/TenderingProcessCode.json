@@ -1,0 +1,84 @@
+{
+ "nombre": "TenderingProcessCode",
+ "nombre_largo": "Tipos de Procedimientos de Contratación en el Sector Público",
+ "version": "2.08",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.08/TenderingProcessCode-2.08.gc",
+ "codigos": [
+  {
+   "codigo": "100",
+   "nombre": "Normas Internas",
+   "name": "Internal rules"
+  },
+  {
+   "codigo": "1",
+   "nombre": "Abierto",
+   "name": "Open"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Restringido",
+   "name": "Restricted"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Negociado sin publicidad",
+   "name": "Negotiated without publicity"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Negociado con publicidad",
+   "name": "Negotiated with publicity"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Diálogo competitivo",
+   "name": "Competitive Dialogue"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Contrato Menor",
+   "name": "Contrato Menor"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Basado en Acuerdo Marco",
+   "name": "Basado en Acuerdo Marco"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Concurso de proyectos",
+   "name": "Concurso de proyectos"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Abierto simplificado",
+   "name": "Abierto simplificado"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Asociación para la innovación",
+   "name": "Asociación para la innovación"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Derivado de asociación para la innovación",
+   "name": "Derivado de asociación para la innovación"
+  },
+  {
+   "codigo": "12",
+   "nombre": "Basado en sistema dinámico de adquisición",
+   "name": "Basado en sistema dinámico de adquisición"
+  },
+  {
+   "codigo": "13",
+   "nombre": "Licitación con negociación",
+   "name": "Licitación con negociación"
+  },
+  {
+   "codigo": "999",
+   "nombre": "Otros",
+   "name": "Otros"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

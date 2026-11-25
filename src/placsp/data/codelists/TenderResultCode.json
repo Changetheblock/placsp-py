@@ -1,0 +1,64 @@
+{
+ "nombre": "TenderResultCode",
+ "nombre_largo": "Tender Result Code",
+ "version": "2.09",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Adjudicado Provisionalmente",
+   "name": "Provisionally Awarded"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Adjudicado Definitivamente",
+   "name": "Finally Awarded"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Desierto",
+   "name": "Void"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Desistimiento",
+   "name": "Abandoned"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Renuncia",
+   "name": "Revoked"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Desierto Provisionalmente",
+   "name": "Provisionally Void"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Desierto Definitivamente",
+   "name": "Finally Void"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Adjudicado",
+   "name": "Awarded"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Formalizado",
+   "name": "Formalized"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Licitador mejor valorado",
+   "name": "Highest Rated"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Encargo Formalizado",
+   "name": "Formalized Commission"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

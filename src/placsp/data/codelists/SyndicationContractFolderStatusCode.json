@@ -1,0 +1,39 @@
+{
+ "nombre": "SyndicationContractFolderStatusCode",
+ "nombre_largo": "Contract Folder Status",
+ "version": "2.04",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc",
+ "codigos": [
+  {
+   "codigo": "PRE",
+   "nombre": "Anuncio Previo",
+   "name": null
+  },
+  {
+   "codigo": "PUB",
+   "nombre": "EN PLAZO",
+   "name": null
+  },
+  {
+   "codigo": "EV",
+   "nombre": "PENDIENTE DE ADJUDICACION",
+   "name": null
+  },
+  {
+   "codigo": "ADJ",
+   "nombre": "Adjudicada",
+   "name": null
+  },
+  {
+   "codigo": "RES",
+   "nombre": "Resuelta",
+   "name": null
+  },
+  {
+   "codigo": "ANUL",
+   "nombre": "Anulada",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

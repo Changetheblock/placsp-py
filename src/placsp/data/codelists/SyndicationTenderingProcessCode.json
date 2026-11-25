@@ -1,0 +1,84 @@
+{
+ "nombre": "SyndicationTenderingProcessCode",
+ "nombre_largo": "Tendering Process Code",
+ "version": "2.07",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.07/SyndicationTenderingProcessCode-2.07.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Abierto",
+   "name": "Open"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Restringido",
+   "name": "Restricted"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Negociado sin publicidad",
+   "name": "Negotiated without publicity"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Negociado con publicidad",
+   "name": "Negotiated with publicity"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Diálogo competitivo",
+   "name": "Competitive dialogue"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Contrato menor",
+   "name": "Minor contract"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Derivado de acuerdo marco",
+   "name": "Contract based on a framework agreement"
+  },
+  {
+   "codigo": "100",
+   "nombre": "Normas internas",
+   "name": "Autodefined"
+  },
+  {
+   "codigo": "999",
+   "nombre": "Otros",
+   "name": "Other"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Concurso de proyectos",
+   "name": "Design contest"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Abierto simplificado",
+   "name": "Simplified open"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Asociación para la innovación",
+   "name": "Association for innovation"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Derivado de asociación para la innovación",
+   "name": "Based on association for innovation"
+  },
+  {
+   "codigo": "12",
+   "nombre": "Basado en un sistema dinámico de adquisición",
+   "name": "Based on a dynamic purchasing system"
+  },
+  {
+   "codigo": "13",
+   "nombre": "Licitación con negociación",
+   "name": "Tender with negotiation"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

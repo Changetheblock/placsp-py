@@ -1,0 +1,159 @@
+{
+ "nombre": "TenderingNoticeTypeCode",
+ "nombre_largo": "Códigos de Tipos de Anuncios Publicados",
+ "version": "2.11",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc",
+ "codigos": [
+  {
+   "codigo": "DOC_PIN",
+   "nombre": "Anuncio Previo",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CN",
+   "nombre": "Anuncio de Licitación",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CD",
+   "nombre": "Anuncio de Pliegos",
+   "name": null
+  },
+  {
+   "codigo": "DOC_DD",
+   "nombre": "Anuncio de Documento Descriptivo",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CAN_PROV",
+   "nombre": "Anuncio de Adjudicación Provisional",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CAN_DEF",
+   "nombre": "Anuncio de Adjudicación Definitiva",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CAN_ADJ",
+   "nombre": "Anuncio de Adjudicación",
+   "name": null
+  },
+  {
+   "codigo": "DOC_FORM",
+   "nombre": "Anuncio de Formalización",
+   "name": null
+  },
+  {
+   "codigo": "RENUNCIA",
+   "nombre": "Anuncio de Renuncia",
+   "name": null
+  },
+  {
+   "codigo": "DESISTIMIENTO",
+   "nombre": "Anuncio de Desistimiento",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_PIN",
+   "nombre": "Anulación de Anuncio Previo",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_CN",
+   "nombre": "Anulación de Anuncio de Licitación",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_CD",
+   "nombre": "Anulación de Anuncio de Pliegos",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_DD",
+   "nombre": "Anulación de Anuncio de Documento Descriptivo",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_CAN_ADJ",
+   "nombre": "Anulación de Anuncio de Adjudicación",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_FORM",
+   "nombre": "Anulación de Anuncio de Formalización",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_RENUNCIA",
+   "nombre": "Anulación de Anuncio de Renuncia",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_DESISTIMIENTO",
+   "nombre": "Anulación de Anuncio de Desistimiento",
+   "name": null
+  },
+  {
+   "codigo": "DOC_MOD",
+   "nombre": "Anuncio modificación de contrato",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_DOC_MOD",
+   "nombre": "Anulación anuncio modificación de contrato",
+   "name": null
+  },
+  {
+   "codigo": "DOC_FORM_ENC",
+   "nombre": "Anuncio de Formalización de Encargo",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_FORM_ENC",
+   "nombre": "Anulación de Anuncio de Formalización de Encargo",
+   "name": null
+  },
+  {
+   "codigo": "PRO_FORM_ENC",
+   "nombre": "Anuncio de Prórroga de Encargo",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CON",
+   "nombre": "Anuncio de Consulta Preliminar de Mercado",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_DOC_CON",
+   "nombre": "Anulación de Anuncio de Consulta Preliminar de Mercado",
+   "name": null
+  },
+  {
+   "codigo": "DOC_PIN_RTL",
+   "nombre": "Anuncio Previo con Reducción de Plazos",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_PIN_RTL",
+   "nombre": "Anulación de Anuncio Previo con Reducción de Plazos",
+   "name": null
+  },
+  {
+   "codigo": "DOC_CCN",
+   "nombre": "Anuncio de Finalización de Contrato",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_CCN",
+   "nombre": "Anulación de Anuncio de Finalización de Contrato",
+   "name": null
+  },
+  {
+   "codigo": "ANUL_PRO_FORM_ENC",
+   "nombre": "Anulación de Anuncio de Prórroga de Encargo",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

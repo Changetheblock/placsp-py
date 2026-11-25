@@ -1,0 +1,19 @@
+{
+ "nombre": "GoodsContractCode",
+ "nombre_largo": "Goods Contract Code",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/GoodsContractCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Alquiler",
+   "name": null
+  },
+  {
+   "codigo": "2",
+   "nombre": "Adquisición",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

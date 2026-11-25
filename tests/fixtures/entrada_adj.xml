@@ -1,0 +1,173 @@
+<entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/900000002</id>
+    <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=EJEMPLO002"/>
+    <summary type="text">Id licitación: EXP-2026/002; Órgano de Contratación: Consejería de Ejemplo; Importe: 500000 EUR; Estado: ADJ</summary>
+    <title>Suministro de equipos informáticos para centros educativos, dos lotes</title>
+    <updated>2026-11-19T09:00:00.000+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+        <cbc:ContractFolderID>EXP-2026/002</cbc:ContractFolderID>
+        <cbc-place-ext:ContractFolderStatusCode languageID="es" listURI="https://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc">ADJ</cbc-place-ext:ContractFolderStatusCode>
+        <cbc:UUID schemeName="TED">00000000-0000-0000-0000-000000000002</cbc:UUID>
+        <cac-place-ext:LocatedContractingParty>
+            <cbc:ContractingPartyTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc">2</cbc:ContractingPartyTypeCode>
+            <cbc:ActivityCode listURI="http://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc">9</cbc:ActivityCode>
+            <cbc:BuyerProfileURIID>https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&amp;idBp=EJEMPLO-PERFIL-2</cbc:BuyerProfileURIID>
+            <cac:Party>
+                <cac:PartyIdentification>
+                    <cbc:ID schemeName="DIR3">A00000000</cbc:ID>
+                </cac:PartyIdentification>
+                <cac:PartyIdentification>
+                    <cbc:ID schemeName="NIF">S0000000A</cbc:ID>
+                </cac:PartyIdentification>
+                <cac:PartyName>
+                    <cbc:Name>Consejería de Ejemplo</cbc:Name>
+                </cac:PartyName>
+                <cac:PostalAddress>
+                    <cbc:CityName>Ciudad Ejemplo</cbc:CityName>
+                    <cbc:PostalZone>10000</cbc:PostalZone>
+                    <cac:Country>
+                        <cbc:IdentificationCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:IdentificationCode>
+                        <cbc:Name>España</cbc:Name>
+                    </cac:Country>
+                </cac:PostalAddress>
+            </cac:Party>
+            <cac-place-ext:ParentLocatedParty>
+                <cac:PartyName>
+                    <cbc:Name>Comunidad Ejemplo</cbc:Name>
+                </cac:PartyName>
+                <cac-place-ext:ParentLocatedParty>
+                    <cac:PartyName>
+                        <cbc:Name>COMUNIDADES AUTÓNOMAS</cbc:Name>
+                    </cac:PartyName>
+                </cac-place-ext:ParentLocatedParty>
+            </cac-place-ext:ParentLocatedParty>
+        </cac-place-ext:LocatedContractingParty>
+        <cac:ProcurementProject>
+            <cbc:Name>Suministro de equipos informáticos para centros educativos, dos lotes</cbc:Name>
+            <cbc:TypeCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc">1</cbc:TypeCode>
+            <cbc:SubTypeCode listURI="http://contrataciondelestado.es/codice/cl/1.04/GoodsContractCode-1.04.gc">2</cbc:SubTypeCode>
+            <cac:BudgetAmount>
+                <cbc:EstimatedOverallContractAmount currencyID="EUR">500000</cbc:EstimatedOverallContractAmount>
+                <cbc:TotalAmount currencyID="EUR">605000</cbc:TotalAmount>
+                <cbc:TaxExclusiveAmount currencyID="EUR">500000</cbc:TaxExclusiveAmount>
+            </cac:BudgetAmount>
+            <cac:RequiredCommodityClassification>
+                <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">30213000</cbc:ItemClassificationCode>
+            </cac:RequiredCommodityClassification>
+            <cac:RealizedLocation>
+                <cbc:CountrySubentity>Extremadura</cbc:CountrySubentity>
+                <cbc:CountrySubentityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/NUTS-2021.gc">ES43</cbc:CountrySubentityCode>
+            </cac:RealizedLocation>
+            <cac:PlannedPeriod>
+                <cbc:StartDate>2026-12-01</cbc:StartDate>
+                <cbc:EndDate>2027-02-28</cbc:EndDate>
+                <cbc:DurationMeasure unitCode="DAY">90</cbc:DurationMeasure>
+            </cac:PlannedPeriod>
+        </cac:ProcurementProject>
+        <cac:ProcurementProjectLot>
+            <cbc:ID schemeName="ID_LOTE">1</cbc:ID>
+            <cac:ProcurementProject>
+                <cbc:Name>Lote 1: Ordenadores portátiles</cbc:Name>
+                <cac:BudgetAmount>
+                    <cbc:TotalAmount currencyID="EUR">363000</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">300000</cbc:TaxExclusiveAmount>
+                </cac:BudgetAmount>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">30213100</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+            </cac:ProcurementProject>
+        </cac:ProcurementProjectLot>
+        <cac:ProcurementProjectLot>
+            <cbc:ID schemeName="ID_LOTE">2</cbc:ID>
+            <cac:ProcurementProject>
+                <cbc:Name>Lote 2: Monitores</cbc:Name>
+                <cac:BudgetAmount>
+                    <cbc:TotalAmount currencyID="EUR">242000</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">200000</cbc:TaxExclusiveAmount>
+                </cac:BudgetAmount>
+                <cac:RequiredCommodityClassification>
+                    <cbc:ItemClassificationCode listURI="http://contrataciondelestado.es/codice/cl/2.04/CPV2008-2.04.gc">30231300</cbc:ItemClassificationCode>
+                </cac:RequiredCommodityClassification>
+            </cac:ProcurementProject>
+        </cac:ProcurementProjectLot>
+        <cac:TenderResult>
+            <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">8</cbc:ResultCode>
+            <cbc:Description>Única oferta presentada; cumple los requisitos de los pliegos.</cbc:Description>
+            <cbc:AwardDate>2026-11-10</cbc:AwardDate>
+            <cbc:ReceivedTenderQuantity>1</cbc:ReceivedTenderQuantity>
+            <cbc:SMEsReceivedTenderQuantity>1</cbc:SMEsReceivedTenderQuantity>
+            <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
+            <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
+            <cbc:AbnormallyLowTendersIndicator>false</cbc:AbnormallyLowTendersIndicator>
+            <cac:Contract>
+                <cbc:ID>1</cbc:ID>
+                <cbc:IssueDate>2026-11-18</cbc:IssueDate>
+            </cac:Contract>
+            <cac:WinningParty>
+                <cac:PartyIdentification>
+                    <cbc:ID schemeName="NIF">B00000000</cbc:ID>
+                </cac:PartyIdentification>
+                <cac:PartyName>
+                    <cbc:Name>Tecnologías Ejemplo, S.L.</cbc:Name>
+                </cac:PartyName>
+            </cac:WinningParty>
+            <cac:AwardedTenderedProject>
+                <cbc:ProcurementProjectLotID>1</cbc:ProcurementProjectLotID>
+                <cac:LegalMonetaryTotal>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">285000</cbc:TaxExclusiveAmount>
+                    <cbc:PayableAmount currencyID="EUR">344850</cbc:PayableAmount>
+                </cac:LegalMonetaryTotal>
+            </cac:AwardedTenderedProject>
+        </cac:TenderResult>
+        <cac:TenderResult>
+            <cbc:ResultCode listURI="http://contrataciondelestado.es/codice/cl/2.09/TenderResultCode-2.09.gc">8</cbc:ResultCode>
+            <cbc:Description>Oferta con mejor relación calidad-precio.</cbc:Description>
+            <cbc:AwardDate>2026-11-10</cbc:AwardDate>
+            <cbc:ReceivedTenderQuantity>3</cbc:ReceivedTenderQuantity>
+            <cbc:LowerTenderAmount currencyID="EUR">150000</cbc:LowerTenderAmount>
+            <cbc:HigherTenderAmount currencyID="EUR">190000</cbc:HigherTenderAmount>
+            <cbc:SMEsReceivedTenderQuantity>2</cbc:SMEsReceivedTenderQuantity>
+            <cbc:SMEAwardedIndicator>false</cbc:SMEAwardedIndicator>
+            <cbc:AwardedOwnerNationalityCode listURI="http://contrataciondelestado.es/codice/cl/2.08/CountryIdentificationCode-2.08.gc">ES</cbc:AwardedOwnerNationalityCode>
+            <cac:WinningParty>
+                <cac:PartyIdentification>
+                    <cbc:ID schemeName="NIF">A00000001</cbc:ID>
+                </cac:PartyIdentification>
+                <cac:PartyName>
+                    <cbc:Name>Pantallas Ejemplo, S.A.</cbc:Name>
+                </cac:PartyName>
+            </cac:WinningParty>
+            <cac:AwardedTenderedProject>
+                <cbc:ProcurementProjectLotID>2</cbc:ProcurementProjectLotID>
+                <cac:LegalMonetaryTotal>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">160000</cbc:TaxExclusiveAmount>
+                    <cbc:PayableAmount currencyID="EUR">193600</cbc:PayableAmount>
+                </cac:LegalMonetaryTotal>
+            </cac:AwardedTenderedProject>
+        </cac:TenderResult>
+        <cac:TenderingTerms>
+            <cbc:FundingProgramCode listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">PRTR</cbc:FundingProgramCode>
+            <cbc:FundingProgramCode listURI="http://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc">EU</cbc:FundingProgramCode>
+        </cac:TenderingTerms>
+        <cac:TenderingProcess>
+            <cbc:ProcedureCode listURI="https://contrataciondelestado.es/codice/cl/2.07/SyndicationTenderingProcessCode-2.07.gc">1</cbc:ProcedureCode>
+            <cbc:UrgencyCode listURI="http://contrataciondelestado.es/codice/cl/1.04/DiligenceTypeCode-1.04.gc">1</cbc:UrgencyCode>
+            <cbc:ContractingSystemCode listURI="http://contrataciondelestado.es/codice/cl/2.08/ContractingSystemTypeCode-2.08.gc">0</cbc:ContractingSystemCode>
+            <cbc:SubmissionMethodCode listURI="http://contrataciondelestado.es/codice/cl/1.04/TenderDeliveryCode-1.04.gc">1</cbc:SubmissionMethodCode>
+            <cbc:OverThresholdIndicator>true</cbc:OverThresholdIndicator>
+            <cac:TenderSubmissionDeadlinePeriod>
+                <cbc:EndDate>2026-10-20</cbc:EndDate>
+                <cbc:EndTime>23:59:00</cbc:EndTime>
+            </cac:TenderSubmissionDeadlinePeriod>
+        </cac:TenderingProcess>
+        <cac-place-ext:ValidNoticeInfo>
+            <cbc-place-ext:NoticeTypeCode listURI="http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc">DOC_CAN_ADJ</cbc-place-ext:NoticeTypeCode>
+            <cac-place-ext:AdditionalPublicationStatus>
+                <cbc-place-ext:PublicationMediaName>Perfil del contratante</cbc-place-ext:PublicationMediaName>
+                <cac-place-ext:AdditionalPublicationDocumentReference>
+                    <cbc:IssueDate>2026-11-19</cbc:IssueDate>
+                </cac-place-ext:AdditionalPublicationDocumentReference>
+            </cac-place-ext:AdditionalPublicationStatus>
+        </cac-place-ext:ValidNoticeInfo>
+    </cac-place-ext:ContractFolderStatus>
+</entry>

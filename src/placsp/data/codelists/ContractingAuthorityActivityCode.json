@@ -1,0 +1,109 @@
+{
+ "nombre": "ContractingAuthorityActivityCode",
+ "nombre_largo": "Código de Actividad del órgano de Contratación",
+ "version": "2.10",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityActivityCode-2.10.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Servicios públicos generales",
+   "name": "General public services"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Defensa",
+   "name": "Defense"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Orden público y seguridad",
+   "name": "Public order and safety"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Asuntos económicos",
+   "name": "Economic affairs"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Protección del medio ambiente",
+   "name": "Environmental protection"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Vivienda y servicios comunitarios",
+   "name": "Housing and community amenities"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Salud",
+   "name": "Health"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Actividades recreativas, cultura y religión",
+   "name": "Recreation, culture and religion"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Educación",
+   "name": "Education"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Protección social",
+   "name": "Social protection"
+  },
+  {
+   "codigo": "101",
+   "nombre": "Actividades aeroportuarias",
+   "name": "Airport-related activities"
+  },
+  {
+   "codigo": "102",
+   "nombre": "Actividades relacionadas con la electricidad",
+   "name": "Electricity-related activities"
+  },
+  {
+   "codigo": "103",
+   "nombre": "Prospección o extracción de carbón u otros combustibles sólidos",
+   "name": "Exploration or extraction of coal or other solid fuels"
+  },
+  {
+   "codigo": "104",
+   "nombre": "Extracción de gas o petróleo",
+   "name": "Extraction of gas or oil"
+  },
+  {
+   "codigo": "105",
+   "nombre": "Actividades portuarias",
+   "name": "Port-related activities"
+  },
+  {
+   "codigo": "106",
+   "nombre": "Servicios postales",
+   "name": "Postal services"
+  },
+  {
+   "codigo": "107",
+   "nombre": "Producción, transporte o distribución de gas o calefacción",
+   "name": "Production, transport or distribution of gas or heat"
+  },
+  {
+   "codigo": "108",
+   "nombre": "Servicios de transporte ferroviario",
+   "name": "Railway services"
+  },
+  {
+   "codigo": "109",
+   "nombre": "Servicios de ferrocarriles urbanos, tranvías, trolebuses o autobuses",
+   "name": "Urban railway, tramway, trolleybus or bus services"
+  },
+  {
+   "codigo": "110",
+   "nombre": "Actividades relacionadas con el agua",
+   "name": "Water-related activities"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

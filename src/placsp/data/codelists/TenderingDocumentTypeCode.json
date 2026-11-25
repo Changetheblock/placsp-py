@@ -1,0 +1,534 @@
+{
+ "nombre": "TenderingDocumentTypeCode",
+ "nombre_largo": "Códigos de Documentos Publicados",
+ "version": "2.11",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.11/TenderingDocumentTypeCode-2.11.gc",
+ "codigos": [
+  {
+   "codigo": "DOC_DESC",
+   "nombre": "Documento Descriptivo",
+   "name": null
+  },
+  {
+   "codigo": "PUB_PIN_DOUE",
+   "nombre": "Anuncio Previo publicado en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_PIN_BOE",
+   "nombre": "Envío de Anuncio Previo al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_PIN_BOE",
+   "nombre": "Anuncio Previo publicado en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_PIN_PLACE",
+   "nombre": "Anuncio Previo publicado en Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CN_DOUE",
+   "nombre": "Anuncio de Licitación publicado en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CN_BOE",
+   "nombre": "Envío de Anuncio de Licitación al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CN_BOE",
+   "nombre": "Anuncio de Licitación publicado en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CN_PLACE",
+   "nombre": "Anuncio de Licitación publicado en Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CD_PLACE",
+   "nombre": "Documento de Pliegos publicado en Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_PROV_PLACE",
+   "nombre": "Documento de Adjudicación Provisional publicado en Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_DEF_DOUE",
+   "nombre": "Documento de Adjudicación Definitiva publicado en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CAN_DEF_BOE",
+   "nombre": "Envío de Documento de Adjudicación Definitiva al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_DEF_BOE",
+   "nombre": "Documento de Adjudicación Definitiva publicado en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_DEF_PLACE",
+   "nombre": "Documento de Adjudicación Definitiva publicado en Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_PIN_DOUE",
+   "nombre": "Envío de Anuncio Previo al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CN_DOUE",
+   "nombre": "Envío de Anuncio de Licitación al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CAN_PROV_DOUE",
+   "nombre": "Envío de Anuncio de Adjudicación Provisional al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ACTA_ADJ",
+   "nombre": "Documento de Acta de Resolución",
+   "name": null
+  },
+  {
+   "codigo": "ACTA_ADM_EXCL",
+   "nombre": "Documento de Acta de Admisión Exclusión",
+   "name": null
+  },
+  {
+   "codigo": "DOC_PPT",
+   "nombre": "Documento de Pliego de Prescripciones Técnicas",
+   "name": null
+  },
+  {
+   "codigo": "DOC_PCAP",
+   "nombre": "Documento de Pliego de Cláusulas Administrativas",
+   "name": null
+  },
+  {
+   "codigo": "DOC_ADD_CD",
+   "nombre": "Documento Adicional de Pliegos",
+   "name": null
+  },
+  {
+   "codigo": "ITEM_SPEC",
+   "nombre": "Documento de Especificación de Producto",
+   "name": null
+  },
+  {
+   "codigo": "ITEM_DESC",
+   "nombre": "Documento de Descripción de Producto",
+   "name": null
+  },
+  {
+   "codigo": "LINK_EXP_PLACE",
+   "nombre": "Documento de detalle del Expediente publicado en la Plataforma",
+   "name": "Link to Expedient Buyer Profile"
+  },
+  {
+   "codigo": "ODS_PUB_CN_DOUE",
+   "nombre": "Anuncio de Licitación publicado en DOUE para Establecimiento de un Sistema Dinámico",
+   "name": "Contract Notice published in OJEU for Dynamic Systems"
+  },
+  {
+   "codigo": "ACTA_FORM",
+   "nombre": "Documento de Acta de Formalización",
+   "name": "Formalization record document"
+  },
+  {
+   "codigo": "CONTR_FORM",
+   "nombre": "Documento de Contrato de Formalización",
+   "name": "Formalization contract document"
+  },
+  {
+   "codigo": "ENVIO_ATPV_DOUE",
+   "nombre": "Envío de Anuncio de Transparencia Previa Voluntaria al DOUE",
+   "name": "Submission of VEAT to OJEU"
+  },
+  {
+   "codigo": "PUB_ATPV_DOUE",
+   "nombre": "Publicación del Anuncio de Transparencia Previa Voluntaria al DOUE",
+   "name": "VEAT Notice published in OJEU"
+  },
+  {
+   "codigo": "DOC_COM_REQDOC",
+   "nombre": "Información adicional en las comunicaciones de requerimiento de documentación",
+   "name": "Additional information in documentation request communications"
+  },
+  {
+   "codigo": "DOC_COM_ADJ",
+   "nombre": "Información adicional en las comunicaciones de adjudicación",
+   "name": "Additional information in award communications"
+  },
+  {
+   "codigo": "DOC_COM_GENDOC",
+   "nombre": "Información adicional en las comunicaciones genéricas",
+   "name": "Additional information in generic communications"
+  },
+  {
+   "codigo": "ENVIO_ORIGINAL_CN_DOUE",
+   "nombre": "Anuncio de Licitación Original publicado en DOUE",
+   "name": "Original Contract Notice published in OJEU"
+  },
+  {
+   "codigo": "ENVIO_ORIGINAL_PIN_DOUE",
+   "nombre": "Anuncio Previo Original publicado en DOUE",
+   "name": "Original Prior Information Notice published in OJEU"
+  },
+  {
+   "codigo": "ENVIO_ORIGINAL_FORM_DOUE",
+   "nombre": "Anuncio de Formalización Original publicado en DOUE",
+   "name": "Original Formalization Notice published in OJEU"
+  },
+  {
+   "codigo": "ENVIO_ORIGINAL_ATPV_DOUE",
+   "nombre": "ATPV Original publicado en DOUE",
+   "name": "Original VEAT Notice published in OJEU"
+  },
+  {
+   "codigo": "ENVIO_PIN_OTROS",
+   "nombre": "Envío de Anuncio Previo a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CN_OTROS",
+   "nombre": "Envío de Anuncio de Licitación a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CAN_PROV_OTROS",
+   "nombre": "Envío de Anuncio de Adjudicación Provisional a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CAN_DEF_OTROS",
+   "nombre": "Envío de Anuncio de Adjudicación Definitiva a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_FORM_OTROS",
+   "nombre": "Envío de Anuncio de Formalización a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_PIN_OTROS",
+   "nombre": "Publicación del Anuncio Previo en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CN_OTROS",
+   "nombre": "Publicación del Anuncio de Licitación en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_PROV_OTROS",
+   "nombre": "Publicación del Anuncio de Adjudicación Provisional en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_CAN_DEF_OTROS",
+   "nombre": "Publicación del Anuncio de Adjudicación Definitiva en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ADJ_OTROS",
+   "nombre": "Envío de Anuncio de Adjudicación a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ADJ_OTROS",
+   "nombre": "Publicación de Anuncio de Adjudicación en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_FORM_OTROS",
+   "nombre": "Publicación del Anuncio de Formalización en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "DOC_COM_INV",
+   "nombre": "Documento Adicional de Comunicaciones de Invitación a Licitar",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_CAN_DEF_DOUE",
+   "nombre": "Envío de Anuncio de Adjudicación definitiva al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_FORM_BOE",
+   "nombre": "Envío de Anuncio de Formalización al BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_FORM_DOUE",
+   "nombre": "Envío de Anuncio de Formalización al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_FORM_BOE",
+   "nombre": "Anuncio de Formalización publicado en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_FORM_DOUE",
+   "nombre": "Anuncio de Formalización publicado en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "NOTICE_CANCELLATION",
+   "nombre": "Documento motivo de anulación",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_PIN_DOUE",
+   "nombre": "Envío de anulación de Anuncio Previo al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_CN_DOUE",
+   "nombre": "Envío de anulación de Anuncio de Licitación al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_ATPV_DOUE",
+   "nombre": "Envío de anulación de ATPV al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_FORM_DOUE",
+   "nombre": "Envío de anulación de Anuncio de Formalización al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_PIN_DOUE",
+   "nombre": "Anulación de Anuncio Previo publicada en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_CN_DOUE",
+   "nombre": "Anulación de Anuncio de Licitación publicada en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_ATPV_DOUE",
+   "nombre": "Anulación de ATPV publicada en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_FORM_DOUE",
+   "nombre": "Anulación de Anuncio de Formalización publicada en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_PIN_BOE",
+   "nombre": "Envío de anulación de Anuncio Previo al BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_CN_BOE",
+   "nombre": "Envío de anulación de Anuncio de Licitación al BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_FORM_BOE",
+   "nombre": "Envío de anulación de Anuncio de Formalización al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_PIN_BOE",
+   "nombre": "Anulación de Anuncio Previo publicada en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_CN_BOE",
+   "nombre": "Anulación de Anuncio de Licitación publicada en BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_FORM_BOE",
+   "nombre": "Anulación de Anuncio de Formalización publicada en BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_PIN_OTROS",
+   "nombre": "Envío de anulación de Anuncio Previo a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_CN_OTROS",
+   "nombre": "Envío de anulación de Anuncio de Licitación a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_FORM_OTROS",
+   "nombre": "Envío de anulación de Anuncio de Formalización a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_PIN_OTROS",
+   "nombre": "Anulación de Anuncio Previo publicada en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_CN_OTROS",
+   "nombre": "Anulación de Anuncio de Licitación publicada en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_FORM_OTROS",
+   "nombre": "Anulación de Anuncio de Formalización publicada en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_ANUL_DESIERTO_DOUE",
+   "nombre": "Envío de anulación de desierto al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_ANUL_DESIERTO_DOUE",
+   "nombre": "Anulación de desierto publicada en DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESIERTO_DOUE",
+   "nombre": "Envío de Desierto al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESIERTO_DOUE",
+   "nombre": "Publicación de Desierto en el DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESIERTO_BOE",
+   "nombre": "Envío de Desierto al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESIERTO_BOE",
+   "nombre": "Publicación de Desierto en el BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESIERTO_OTROS",
+   "nombre": "Envío de Desierto a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESIERTO_OTROS",
+   "nombre": "Publicación de Desierto en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_RENUNCIA_DOUE",
+   "nombre": "Envío de Renuncia al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_RENUNCIA_DOUE",
+   "nombre": "Publicación de Renuncia en el DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_RENUNCIA_BOE",
+   "nombre": "Envío de Renuncia al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_RENUNCIA_BOE",
+   "nombre": "Publicación de Renuncia en el BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_RENUNCIA_OTROS",
+   "nombre": "Envío de Renuncia a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_RENUNCIA_OTROS",
+   "nombre": "Publicación de Renuncia en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESISTIMIENTO_DOUE",
+   "nombre": "Envío de Desistimiento al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESISTIMIENTO_DOUE",
+   "nombre": "Publicación de Desistimiento en el DOUE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESISTIMIENTO_BOE",
+   "nombre": "Envío de Desistimiento al BOE",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESISTIMIENTO_BOE",
+   "nombre": "Publicación de Desistimiento en el BOE",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_DESISTIMIENTO_OTROS",
+   "nombre": "Envío de Desistimiento a Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "PUB_DESISTIMIENTO_OTROS",
+   "nombre": "Publicación de Desistimiento en Otros Diarios",
+   "name": null
+  },
+  {
+   "codigo": "CONTRACT_MODIFICATION",
+   "nombre": "Documento adicional modificación del contrato",
+   "name": null
+  },
+  {
+   "codigo": "LINK_EXP_FRAMEWORKAGREEMENT_PLACE",
+   "nombre": "Documento de detalle del Establecimiento de Acuerdo Marco publicado en la Plataforma",
+   "name": null
+  },
+  {
+   "codigo": "ENVIO_MODCON_DOUE",
+   "nombre": "Envío de Modificación de Contrato al DOUE",
+   "name": null
+  },
+  {
+   "codigo": "DOC_COM_QRN",
+   "nombre": "Información adicional en las comunicaciones de admisión y exclusión",
+   "name": null
+  },
+  {
+   "codigo": "DOC_COM_ACTDOC",
+   "nombre": "Información adicional en las comunicaciones de actualización",
+   "name": null
+  },
+  {
+   "codigo": "DOC_COM_UP",
+   "nombre": "Comunicación de actualización",
+   "name": null
+  },
+  {
+   "codigo": "PUB_FORM_BASE_FRAMEWORKAGREEMENT_DOUE",
+   "nombre": "Anuncio de Formalización publicado en DOUE del Acuerdo Marco en que se basa el expediente",
+   "name": null
+  },
+  {
+   "codigo": "ANEXO_CCN",
+   "nombre": "Documento del Anuncio de Finalización de Contrato",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

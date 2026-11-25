@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "placsp"
+version = "0.1.0"
+description = "Lectura de los canales de sindicación ATOM de la Plataforma de Contratación del Sector Público (PLACSP, España): licitaciones y adjudicaciones CODICE como dataclasses, exportables a JSONL, CSV y parquet."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "ChangeTheBlock" }]
+keywords = ["placsp", "contratacion publica", "licitaciones", "codice", "atom", "open data", "spain", "public procurement"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Natural Language :: Spanish",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Office/Business",
+  "Topic :: Text Processing :: Markup :: XML",
+]
+dependencies = ["requests>=2.25"]
+
+[project.optional-dependencies]
+parquet = ["pandas>=1.5", "pyarrow>=10"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/changetheblock/placsp-py"
+Source = "https://github.com/changetheblock/placsp-py"
+Issues = "https://github.com/changetheblock/placsp-py/issues"
+"Datos abiertos PLACSP" = "https://contrataciondelestado.es/wps/portal/DatosAbiertos"
+
+[project.scripts]
+placsp = "placsp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+placsp = ["data/codelists/*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

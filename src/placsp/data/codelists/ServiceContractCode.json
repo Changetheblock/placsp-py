@@ -1,0 +1,144 @@
+{
+ "nombre": "ServiceContractCode",
+ "nombre_largo": "Service Contract Code",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/ServiceContractCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Servicios de mantenimiento y reparación",
+   "name": "Maintenance and repair services"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Servicios de transporte por vía terrestre, incluidos los servicios de furgones blindados y servicios de mensajería, excepto el transporte de correo",
+   "name": "Land transport services, including armoured car services, and courier services, except transport of mail"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Servicios de transporte aéreo: transporte de pasajeros y carga, excepto el transporte de correo",
+   "name": "Air transport services of passengers and freight, except transport of mail"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Transporte de correo por vía terrestre y por vía aérea",
+   "name": "Transport of mail by land and by air"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Servicios de telecomunicación",
+   "name": "Telecommunications services"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Servicios financieros: a) servicios de seguros; b) servicios bancarios y de inversión",
+   "name": "Financial services: (a) Insurance services (b) Banking and investment services"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Servicios de informática y servicios conexos",
+   "name": "Computer and related services"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Servicios de investigación y desarrollo",
+   "name": "Research and development services"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Servicios de contabilidad, auditoría y teneduría de libros",
+   "name": "Accounting, auditing and bookkeeping services"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Servicios de investigación de estudios y encuestas de la opinión pública",
+   "name": "Market research and public opinion polling services"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Servicios de consultores de dirección y servicios conexos",
+   "name": "Management consulting services and related services"
+  },
+  {
+   "codigo": "12",
+   "nombre": "Servicios de arquitectura; servicios de ingeniería y servicios integrados de ingeniería; servicios de planificación urbana y servicios de arquitectura paisajista. Servicios conexos de consultores en ciencia y tecnología. Servicios de ensayos y análisis técnicos",
+   "name": "Architectural services; engineering services and integrated engineering services; urban planning and landscape engineering services; related scientific and technical consulting services; technical testing and analysis services"
+  },
+  {
+   "codigo": "13",
+   "nombre": "Servicios de publicidad",
+   "name": "Advertising services"
+  },
+  {
+   "codigo": "14",
+   "nombre": "Servicios de limpieza de edificios y servicios de administración de bienes raíces",
+   "name": "Building-cleaning services and property management services"
+  },
+  {
+   "codigo": "15",
+   "nombre": "Servicios editoriales y de imprenta, por tarifa o por contrato",
+   "name": "Publishing and printing services on a fee or contract basis"
+  },
+  {
+   "codigo": "16",
+   "nombre": "Servicios de alcantarillado y eliminación de desperdicios: servicios de saneamiento y servicios similares",
+   "name": "Sewage and refuse disposal services; sanitation and similar services"
+  },
+  {
+   "codigo": "17",
+   "nombre": "Servicios de hostelería y restaurante",
+   "name": "Hotel and restaurant services"
+  },
+  {
+   "codigo": "18",
+   "nombre": "Servicios de transporte por ferrocarril",
+   "name": "Rail transport services"
+  },
+  {
+   "codigo": "19",
+   "nombre": "Servicios de transporte fluvial y marítimo",
+   "name": "Water transport services"
+  },
+  {
+   "codigo": "20",
+   "nombre": "Servicios de transporte complementarios y auxiliares",
+   "name": "Supporting and auxiliary transport services"
+  },
+  {
+   "codigo": "21",
+   "nombre": "Servicios jurídicos",
+   "name": "Legal services"
+  },
+  {
+   "codigo": "22",
+   "nombre": "Servicios de colocación y suministro de personal",
+   "name": "Personnel placement and supply services"
+  },
+  {
+   "codigo": "23",
+   "nombre": "Servicios de investigación y seguridad, excepto los servicios de furgones blindados",
+   "name": "Investigation and security services, except armoured car services"
+  },
+  {
+   "codigo": "24",
+   "nombre": "Servicios de educación y formación profesional",
+   "name": "Education and vocational education services"
+  },
+  {
+   "codigo": "25",
+   "nombre": "Servicios sociales y de salud",
+   "name": "Health and social services"
+  },
+  {
+   "codigo": "26",
+   "nombre": "Servicios de esparcimiento, culturales y deportivos",
+   "name": "Recreational, cultural and sporting services"
+  },
+  {
+   "codigo": "27",
+   "nombre": "Otros servicios",
+   "name": "Other services"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

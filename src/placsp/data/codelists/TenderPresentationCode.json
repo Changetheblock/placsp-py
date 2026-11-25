@@ -1,0 +1,24 @@
+{
+ "nombre": "TenderPresentationCode",
+ "nombre_largo": "TenderPresentation Code",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/TenderPresentationCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "A un solo lote",
+   "name": null
+  },
+  {
+   "codigo": "2",
+   "nombre": "A todos los lotes",
+   "name": null
+  },
+  {
+   "codigo": "3",
+   "nombre": "A uno o varios lotes",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

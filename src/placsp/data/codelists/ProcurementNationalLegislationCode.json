@@ -1,0 +1,29 @@
+{
+ "nombre": "ProcurementNationalLegislationCode",
+ "nombre_largo": "Procurement National Legislation Code",
+ "version": "2.08",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.08/ProcurementNationalLegislationCode-2.08.gc",
+ "codigos": [
+  {
+   "codigo": "0",
+   "nombre": "No aplica",
+   "name": "Not applicable"
+  },
+  {
+   "codigo": "1",
+   "nombre": "RDL 3/2020",
+   "name": "RDL 3/2020"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Ley 24/2011",
+   "name": "Ley 24/2011"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Ley 9/2017",
+   "name": "Ley 9/2017"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

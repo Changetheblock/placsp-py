@@ -1,0 +1,79 @@
+{
+ "nombre": "FundingProgramCode",
+ "nombre_largo": "Códigos de Programas de financiación",
+ "version": "2.08",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.08/FundingProgramCode-2.08.gc",
+ "codigos": [
+  {
+   "codigo": "EU",
+   "nombre": "Financiación con fondos de la UE",
+   "name": "Financing with EU funds"
+  },
+  {
+   "codigo": "NAC",
+   "nombre": "Subvencionado por un programa nacional",
+   "name": "National Program Funded"
+  },
+  {
+   "codigo": "AUT",
+   "nombre": "Subvencionado por un programa autonómico",
+   "name": "Autonomic Region Program Funded"
+  },
+  {
+   "codigo": "LOC",
+   "nombre": "Subvencionado por un programa local",
+   "name": "Local Program Funded"
+  },
+  {
+   "codigo": "CPTI",
+   "nombre": "Compra Pública de Tecnología Innovadora",
+   "name": "Public Procurement of Innovative Technology"
+  },
+  {
+   "codigo": "CPP",
+   "nombre": "Compra Pública Precomercial",
+   "name": "Pre-commercial Public Procurement"
+  },
+  {
+   "codigo": "NO-EU",
+   "nombre": "No hay financiación con fondos de la UE",
+   "name": "There is no financing with EU funds"
+  },
+  {
+   "codigo": "REU",
+   "nombre": "Ayuda a la Recuperación para la cohesión y los territorios de Europa",
+   "name": "Recovery assistance for cohesion and the territories of Europe"
+  },
+  {
+   "codigo": "FEDER",
+   "nombre": "Fondo Europeo de Desarrollo Regional",
+   "name": "European Regional Development Fund"
+  },
+  {
+   "codigo": "FSE+",
+   "nombre": "Fondo Social Europeo Plus",
+   "name": "European Social Fund Plus"
+  },
+  {
+   "codigo": "FEADER",
+   "nombre": "Fondo Europeo Agrícola del Desarrollo Rural",
+   "name": "European Agricultural Fund for Rural Development"
+  },
+  {
+   "codigo": "FEMP",
+   "nombre": "Fondo Europeo Marítimo y de Pesca",
+   "name": "European Maritime and Fisheries Fund"
+  },
+  {
+   "codigo": "PRTR",
+   "nombre": "Asociado al Plan de Recuperación, Transformación y Resiliencia",
+   "name": "Associated with the Recovery, Transformation and Resilience Plan"
+  },
+  {
+   "codigo": "OFE",
+   "nombre": "Otros Fondos Europeos",
+   "name": "Other European Funds"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

@@ -1,0 +1,119 @@
+{
+ "nombre": "WorksContractCode",
+ "nombre_largo": "Works Contract Code",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/WorksContractCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "4500",
+   "nombre": "Construcción",
+   "name": null
+  },
+  {
+   "codigo": "4510",
+   "nombre": "Preparación de obras",
+   "name": null
+  },
+  {
+   "codigo": "4511",
+   "nombre": "Demolición de inmuebles y movimientos de tierras",
+   "name": null
+  },
+  {
+   "codigo": "4512",
+   "nombre": "Perforaciones y sondeos",
+   "name": null
+  },
+  {
+   "codigo": "4520",
+   "nombre": "Construcción general de inmuebles y obras de ingeniería civil",
+   "name": null
+  },
+  {
+   "codigo": "4521",
+   "nombre": "Construcción general de edificios y obras singulares de ingeniería civil (puentes, túneles, etc.)",
+   "name": null
+  },
+  {
+   "codigo": "4522",
+   "nombre": "Construcción de cubiertas y estructuras de cerramiento",
+   "name": null
+  },
+  {
+   "codigo": "4523",
+   "nombre": "Construcción de autopistas,carreteras, campos de aterrizaje, vías férreas y centros deportivos",
+   "name": null
+  },
+  {
+   "codigo": "4524",
+   "nombre": "Obras hidráulicas",
+   "name": null
+  },
+  {
+   "codigo": "4525",
+   "nombre": "Otras construcciones especializadas",
+   "name": null
+  },
+  {
+   "codigo": "4530",
+   "nombre": "Instalación de edificios y obras",
+   "name": null
+  },
+  {
+   "codigo": "4531",
+   "nombre": "Instalación eléctrica",
+   "name": null
+  },
+  {
+   "codigo": "4532",
+   "nombre": "Aislamiento térmico, acústico y antivibratorio",
+   "name": null
+  },
+  {
+   "codigo": "4533",
+   "nombre": "Fontanería",
+   "name": null
+  },
+  {
+   "codigo": "4534",
+   "nombre": "Otras instalaciones de edificios y obras",
+   "name": null
+  },
+  {
+   "codigo": "4540",
+   "nombre": "Acabado de edificios y obras",
+   "name": null
+  },
+  {
+   "codigo": "4541",
+   "nombre": "Revocamiento",
+   "name": null
+  },
+  {
+   "codigo": "4542",
+   "nombre": "Instalaciones de carpintería",
+   "name": null
+  },
+  {
+   "codigo": "4543",
+   "nombre": "Revestimiento de suelos y paredes",
+   "name": null
+  },
+  {
+   "codigo": "4544",
+   "nombre": "Pintura y acristalamiento",
+   "name": null
+  },
+  {
+   "codigo": "4545",
+   "nombre": "Otros acabados de edificios y obras",
+   "name": null
+  },
+  {
+   "codigo": "4550",
+   "nombre": "Alquiler de equipo de construcción o demolición con operario",
+   "name": null
+  }
+ ],
+ "descargado": "2026-11-22"
+}

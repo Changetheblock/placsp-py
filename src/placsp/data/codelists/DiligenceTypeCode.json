@@ -1,0 +1,24 @@
+{
+ "nombre": "DiligenceTypeCode",
+ "nombre_largo": "Diligence Type Code Qualifier",
+ "version": "2006",
+ "uri": "https://contrataciondelestado.es/codice/cl/1.04/DiligenceTypeCode-1.04.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Ordinaria",
+   "name": "Ordinary"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Urgente",
+   "name": "Urgency"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Emergencia",
+   "name": "Emergency"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

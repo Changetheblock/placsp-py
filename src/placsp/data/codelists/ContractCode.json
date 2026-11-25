@@ -1,0 +1,64 @@
+{
+ "nombre": "ContractCode",
+ "nombre_largo": "Tipos de Contrato",
+ "version": "2.08",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.08/ContractCode-2.08.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Suministros",
+   "name": "Goods"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Servicios",
+   "name": "Services"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Obras",
+   "name": "Works"
+  },
+  {
+   "codigo": "21",
+   "nombre": "Gestión de Servicios Públicos",
+   "name": "Public services management"
+  },
+  {
+   "codigo": "22",
+   "nombre": "Concesión de Servicios",
+   "name": "Services concession"
+  },
+  {
+   "codigo": "31",
+   "nombre": "Concesión de Obras Públicas",
+   "name": "Public works concession"
+  },
+  {
+   "codigo": "32",
+   "nombre": "Concesión de Obras",
+   "name": "Works concession"
+  },
+  {
+   "codigo": "40",
+   "nombre": "Colaboración entre el sector público y sector privado",
+   "name": "Public and private sector collaboration"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Administrativo especial",
+   "name": "Special Administrative"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Privado",
+   "name": "Private"
+  },
+  {
+   "codigo": "50",
+   "nombre": "Patrimonial",
+   "name": "Patrimonial"
+  }
+ ],
+ "descargado": "2026-11-22"
+}

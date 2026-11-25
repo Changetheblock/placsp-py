@@ -1,0 +1,69 @@
+{
+ "nombre": "ContractingAuthorityCode",
+ "nombre_largo": "Contracting Authority Code Qualifier",
+ "version": "2.10",
+ "uri": "https://contrataciondelestado.es/codice/cl/2.10/ContractingAuthorityCode-2.10.gc",
+ "codigos": [
+  {
+   "codigo": "1",
+   "nombre": "Autoridad estatal",
+   "name": "Central government authority"
+  },
+  {
+   "codigo": "2",
+   "nombre": "Autoridad regional",
+   "name": "Regional authority"
+  },
+  {
+   "codigo": "3",
+   "nombre": "Autoridad local",
+   "name": "Local authority"
+  },
+  {
+   "codigo": "4",
+   "nombre": "Organismo de Derecho público",
+   "name": "Body governed by public law"
+  },
+  {
+   "codigo": "5",
+   "nombre": "Otras Entidades del Sector Público",
+   "name": "Other public sector entities"
+  },
+  {
+   "codigo": "6",
+   "nombre": "Organismo de Derecho público bajo el control de una autoridad estatal",
+   "name": "Body governed by public law, controlled by a central government authority"
+  },
+  {
+   "codigo": "7",
+   "nombre": "Organismo de Derecho público bajo el control de una autoridad regional",
+   "name": "Body governed by public law, controlled by a regional authority"
+  },
+  {
+   "codigo": "8",
+   "nombre": "Organismo de Derecho público bajo el control de una autoridad local",
+   "name": "Body governed by public law, controlled by a local authority"
+  },
+  {
+   "codigo": "9",
+   "nombre": "Empresa pública bajo el control de una autoridad estatal",
+   "name": "Public undertaking, controlled by a central government authority"
+  },
+  {
+   "codigo": "10",
+   "nombre": "Empresa pública bajo el control de una autoridad regional",
+   "name": "Public undertaking, controlled by a regional authority"
+  },
+  {
+   "codigo": "11",
+   "nombre": "Empresa pública bajo el control de una autoridad local",
+   "name": "Public undertaking, controlled by a local authority"
+  },
+  {
+   "codigo": "12",
+   "nombre": "Entidad con derechos especiales o exclusivos",
+   "name": "Entity with special or exclusive rights"
+  }
+ ],
+ "descargado": "2026-11-22"
+}
