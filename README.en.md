@@ -19,9 +19,11 @@ analysis can start from a table.
 
 ## Installation
 
+The package is not on PyPI yet; for now it installs from GitHub:
+
 ```bash
-pip install placsp
-pip install "placsp[parquet]"      # pandas and pyarrow for parquet output
+pip install "git+https://github.com/Changetheblock/placsp-py"
+pip install "placsp[parquet] @ git+https://github.com/Changetheblock/placsp-py"      # pandas and pyarrow for parquet output
 ```
 
 From source:

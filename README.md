@@ -19,14 +19,16 @@ librería resuelve esa parte para que el análisis empiece en una tabla.
 
 ## Instalación
 
+El paquete todavía no está en PyPI; de momento se instala desde GitHub:
+
 ```bash
-pip install placsp
+pip install "git+https://github.com/Changetheblock/placsp-py"
 ```
 
 Con soporte de parquet (pandas y pyarrow):
 
 ```bash
-pip install "placsp[parquet]"
+pip install "placsp[parquet] @ git+https://github.com/Changetheblock/placsp-py"
 ```
 
 Desde el código fuente:
